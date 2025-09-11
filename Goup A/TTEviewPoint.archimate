@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="(new model)" id="id-d7b43763424644bea30d9b702ab3055b" version="5.0.0">
+  <folder name="Strategy" id="id-7d3a5df5ad314eb1afcf7291561648b1" type="strategy"/>
+  <folder name="Business" id="id-3568760a82704df98d7e09d67041f3da" type="business"/>
+  <folder name="Application" id="id-d0a5ff3c3754461895be074eb3e6ada7" type="application">
+    <element xsi:type="archimate:ApplicationService" name="DATGD01 - Governer document" id="id-1d442f09dbae4966af36b22ae2880712"/>
+    <element xsi:type="archimate:ApplicationService" name="DATUR02 User &amp; Role" id="id-ddd332ce9a5243c3b5262a05635df5be"/>
+    <element xsi:type="archimate:ApplicationService" name="DATAL03 - Approval Log" id="id-3d90521c07364e3c8ea04aa7e191d5f0"/>
+    <element xsi:type="archimate:ApplicationService" name="DATDS04 - Digital Signature" id="id-093c8c3a683948459a16612a687292fd"/>
+    <element xsi:type="archimate:ApplicationService" name="DATN05 - Notivication" id="id-550b83c754ff4599b2966b8cd4270b0d"/>
+  </folder>
+  <folder name="Technology &amp; Physical" id="id-29d7a8e7653d42e9b1a8cb783bb36019" type="technology"/>
+  <folder name="Motivation" id="id-505a639362de47088306eb68e0ea3ab6" type="motivation"/>
+  <folder name="Implementation &amp; Migration" id="id-13d11bed43b64f798a29672a6cfe6f4e" type="implementation_migration"/>
+  <folder name="Other" id="id-6dd608cc06e94505a4212989631782a8" type="other"/>
+  <folder name="Relations" id="id-5a622f001b7f422db670090e2ef7fa68" type="relations">
+    <element xsi:type="archimate:CompositionRelationship" id="id-045a9d25d78a4fa496a56075111bd5c1" source="id-1d442f09dbae4966af36b22ae2880712" target="id-ddd332ce9a5243c3b5262a05635df5be"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-f5fb8aa2e2084fd99a9485726ac87a7c" source="id-ddd332ce9a5243c3b5262a05635df5be" target="id-3d90521c07364e3c8ea04aa7e191d5f0"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-842ccea982fa4368bff921569e117662" source="id-3d90521c07364e3c8ea04aa7e191d5f0" target="id-093c8c3a683948459a16612a687292fd"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-a417bf591ebf454d9bc749dceb4ba99d" source="id-3d90521c07364e3c8ea04aa7e191d5f0" target="id-550b83c754ff4599b2966b8cd4270b0d"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-989a312872ab4cb0bd0d423e8ec9e79b" source="id-093c8c3a683948459a16612a687292fd" target="id-ddd332ce9a5243c3b5262a05635df5be"/>
+  </folder>
+  <folder name="Views" id="id-b6d0bd57a45f40d5bf02a2e9fb66adaa" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-00b4fe48b5df4de2b1235cf391509974"/>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="ApplicationViewPoint" id="id-134fe729190f4a788fade91c2cdd6ed8">
+      <child xsi:type="archimate:DiagramObject" id="id-a9ce6d0b0c2b4e24bcbd4ffa3e2733fa" archimateElement="id-1d442f09dbae4966af36b22ae2880712">
+        <bounds x="204" y="192" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-9f6f2337191c45e1903b7f8b91e28eb8" source="id-a9ce6d0b0c2b4e24bcbd4ffa3e2733fa" target="id-1bf6543d69724cc8a336c8a40b03f19c" archimateRelationship="id-045a9d25d78a4fa496a56075111bd5c1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-1bf6543d69724cc8a336c8a40b03f19c" targetConnections="id-9f6f2337191c45e1903b7f8b91e28eb8 id-08dee73da4454c5898ebb58e357598e5" archimateElement="id-ddd332ce9a5243c3b5262a05635df5be">
+        <bounds x="420" y="336" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a60f7e3ba56549599444bfd4783a9674" source="id-1bf6543d69724cc8a336c8a40b03f19c" target="id-46e6f236f09845debfee7ad4b4d4fac0" archimateRelationship="id-f5fb8aa2e2084fd99a9485726ac87a7c"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-46e6f236f09845debfee7ad4b4d4fac0" targetConnections="id-a60f7e3ba56549599444bfd4783a9674" archimateElement="id-3d90521c07364e3c8ea04aa7e191d5f0">
+        <bounds x="624" y="192" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-cb5af10f274244b6abc9d917e36ebf39" source="id-46e6f236f09845debfee7ad4b4d4fac0" target="id-6fd1d65b04d84832b5181d5efd125943" archimateRelationship="id-a417bf591ebf454d9bc749dceb4ba99d"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-db4bbbddedf940b8a5e7a7d98ad356e7" archimateElement="id-093c8c3a683948459a16612a687292fd">
+        <bounds x="804" y="348" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-08dee73da4454c5898ebb58e357598e5" source="id-db4bbbddedf940b8a5e7a7d98ad356e7" target="id-1bf6543d69724cc8a336c8a40b03f19c" archimateRelationship="id-989a312872ab4cb0bd0d423e8ec9e79b"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-6fd1d65b04d84832b5181d5efd125943" targetConnections="id-cb5af10f274244b6abc9d917e36ebf39" archimateElement="id-550b83c754ff4599b2966b8cd4270b0d">
+        <bounds x="972" y="192" width="120" height="55"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>
